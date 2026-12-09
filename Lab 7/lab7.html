@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 7 - Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="sidenav">
+        <a href="#home">Home</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#profile">Profile</a>
+        <a href="#skills">Skills</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Login</a>
+    </nav>
+
+    <main class="main-content">
+        
+        <section id="home" class="hero-section">
+            <div class="transparent-text-box">
+                <h1>Welcome to My Digital Space</h1>
+                <p>Web Developer • Designer • Problem Solver</p>
+            </div>
+        </section>
+
+        <section id="gallery" class="section-container">
+            <h2>Featured Projects</h2>
+            <div class="slideshow-container">
+                <div class="slide fade">
+                    <img src="project1.jpg" alt="Project 1">
+                    <div class="caption">Project One: Web App Interface</div>
+                </div>
+                <div class="slide fade">
+                    <img src="project2.png" alt="Project 2">
+                    <div class="caption">Project Two: Creative Design System</div>
+                </div>
+                <div class="slide fade">
+                    <img src="project3.jpg" alt="Project 3">
+                    <div class="caption">Project Three: Mobile Dashboard</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="profile" class="section-container">
+            <h2>About Me</h2>
+            <div class="profile-card">
+                <img src="Profile Avatar.jpg" alt="Profile Avatar" class="profile-img">
+                <h3>Alex Mercer</h3>
+                <p class="title">Front-End Developer</p>
+                <p>Passionate about building clean, accessible, and interactive web experiences.</p>
+                <div class="social-links">
+                    <a href="#">GitHub</a>
+                    <a href="#">LinkedIn</a>
+                    <a href="#">Twitter</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section-container">
+            <h2>My Skills & Project Completion</h2>
+            <div class="skill-item">
+                <p>HTML & CSS (90%)</p>
+                <div class="progress-container">
+                    <div class="progress-bar" data-target="90%">0%</div>
+                </div>
+            </div>
+            <div class="skill-item">
+                <p>JavaScript Interactivity (75%)</p>
+                <div class="progress-container">
+                    <div class="progress-bar" data-target="75%">0%</div>
+                </div>
+            </div>
+            <button id="animate-skills-btn" class="btn">Animate Progress</button>
+        </section>
+
+        <section id="faq" class="section-container">
+            <h2>Frequently Asked Questions</h2>
+            
+            <button class="collapsible">What technologies do you specialize in?</button>
+            <div class="collapsible-content">
+                <p>I specialize in HTML5, CSS3, modern JavaScript (ES6+), and responsive UI/UX design.</p>
+            </div>
+
+            <button class="collapsible">Are you available for freelance work?</button>
+            <div class="collapsible-content">
+                <p>Yes! Feel free to log in below or reach out via my social links to discuss your project.</p>
+            </div>
+        </section>
+
+        <section id="contact" class="form-bg-section">
+            <form class="overlay-form">
+                <h2>Member Login</h2>
+                <label for="email"><b>Email</b></label>
+                <input type="email" id="email" placeholder="Enter Email" required>
+
+                <label for="psw"><b>Password</b></label>
+                <input type="password" id="psw" placeholder="Enter Password" required>
+
+                <button type="submit" class="btn">Login</button>
+            </form>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
