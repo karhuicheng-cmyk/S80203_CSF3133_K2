@@ -1,0 +1,75 @@
+/* 1. Custom Theme Variables and Body Font */
+:root {
+  --bs-primary: #4f46e5;
+  --bs-primary-rgb: 79, 70, 229;
+  --bs-body-font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* 2. Headings Font and Paragraph Line Height */
+h1, h2, h3, .navbar-brand {
+  font-family: 'Space Grotesk', 'Trebuchet MS', sans-serif;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* 3. Navigation Bar and Active Link Styling */
+.navbar {
+  background-color: #4f46e5;
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+  text-align: left;
+}
+
+.navbar .nav-link.active {
+  color: #facc15 !important;
+  font-weight: 600;
+}
+
+/* 4. Hero Header Cover Background */
+.hero-banner {
+  background-image: linear-gradient(135deg, #312e81 0%, #4f46e5 100%);
+  background-size: cover;
+  background-position: center;
+}
+
+/* 5. Product Cards, Cover Gradients, and Hover Lift */
+.card {
+  margin-bottom: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.product-cover {
+  height: 150px;
+  background-size: cover;
+}
+
+.prod-1 {
+  background-image: linear-gradient(135deg, #c4b5fd, #6366f1);
+}
+
+.prod-2 {
+  background-image: linear-gradient(135deg, #fbbf24, #9333ea);
+}
+
+.prod-3 {
+  background-image: linear-gradient(135deg, #cbd5e1, #1e293b);
+}
+
+/* 6. Footer Styling */
+footer {
+  background-color: #1e1b4b;
+  color: #fff;
+  text-align: center;
+  padding: 24px 16px;
+}
