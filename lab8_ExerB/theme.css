@@ -1,0 +1,108 @@
+/* 1. Custom Brand Variables (Requirement 8) */
+:root {
+  --brand: #0E7490;
+  --brand-dark: #0B3C49;
+  --brand-sand: #FDF6E7;
+  --brand-accent: #F2B544;
+  --bs-primary: #0E7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --bs-body-font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --bs-body-color: #22333B;
+}
+
+/* 2. Headings Typography */
+h1, h2, h3, .navbar-brand {
+  font-family: 'Playfair Display', Georgia, "Times New Roman", serif;
+}
+
+/* 3. Sticky Navigation Bar & Logo */
+.navbar {
+  background-color: var(--brand-dark);
+}
+
+.navbar .nav-link.active {
+  color: var(--brand-accent) !important;
+  font-weight: 600;
+}
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: var(--brand-accent);
+  color: var(--brand-dark);
+  font-size: 0.9rem;
+}
+
+/* 4. Custom Branded Accent Button */
+.btn-accent {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: var(--brand-dark);
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+  background-color: #e0a332;
+  border-color: #e0a332;
+  color: var(--brand-dark);
+}
+
+/* 5. Hero Carousel Slides */
+.hero-slide {
+  height: 460px;
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-slide h1,
+.hero-slide h2,
+.hero-slide p {
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+}
+
+.slide-1 {
+  background-image: linear-gradient(180deg, rgba(14, 116, 144, 0.85), rgba(11, 60, 73, 0.95));
+}
+
+.slide-2 {
+  background-image: linear-gradient(135deg, rgba(11, 60, 73, 0.92), rgba(14, 116, 144, 0.85));
+}
+
+.slide-3 {
+  background-image: linear-gradient(160deg, rgba(14, 116, 144, 0.88), rgba(11, 60, 73, 0.94));
+}
+
+/* 6. Room Cards & Sand Section */
+.bg-sand {
+  background-color: var(--brand-sand);
+}
+
+.room-art {
+  height: 150px;
+  background-size: cover;
+}
+
+.room-art-1 {
+  background-image: linear-gradient(180deg, #0E7490 60%, #78716c 100%);
+}
+
+.room-art-2 {
+  background-image: linear-gradient(180deg, #d97706 0%, #0E7490 75%);
+}
+
+.room-art-3 {
+  background-image: linear-gradient(180deg, #e0f2fe 55%, #0E7490 100%);
+}
+
+.badge-popular {
+  background-color: var(--brand-accent);
+}
+
+/* 7. Footer */
+footer {
+  background-color: var(--brand-dark);
+}
