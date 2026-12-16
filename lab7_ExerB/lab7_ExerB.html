@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KampusFit Club Membership</title>
+  <!-- External CSS file -->
+  <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+
+  <!-- 2. Fixed Left Side Navigation -->
+  <nav class="sidenav" aria-label="KampusFit navigation">
+    <a href="#about">About</a>
+    <a href="#coach">Coach</a>
+    <a href="#join">Join</a>
+  </nav>
+
+  <!-- Main Content Container -->
+  <div class="main-wrapper">
+    <!-- 1. Transparent Image Text Banner -->
+    <header class="hero-banner">
+      <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMjAwIDMyMCc+PHJlY3Qgd2lkdGg9JzEyMDAnIGhlaWdodD0nMzIwJyBmaWxsPScjMGYxNzJhJy8+PHBvbHlnb24gcG9pbnRzPScwLDMyMCA0NTAsMCA3NTAsMCAzMDAsMzIwJyBmaWxsPScjMWUyOTNiJy8+PGNpcmNsZSBjeD0nOTgwJyBjeT0nMTYwJyByPScxMTAnIGZpbGw9JyNmOTczMTYnIG9wYWNpdHk9JzAuMjUnLz48L3N2Zz4=" alt="KampusFit training arena banner">
+      <div class="hero-overlay">
+        <h1>KampusFit Student Club</h1>
+        <p>Train stronger, stay energized, and build lifelong campus fitness habits.</p>
+      </div>
+    </header>
+
+    <main>
+      <!-- About Section -->
+      <section id="about" class="content-section">
+        <h2>About KampusFit</h2>
+        <p>
+          KampusFit is UMT's student-led fitness and wellness community. Whether you are a beginner looking to stay active between lectures or an athlete training for varsity tournaments, our weekly sessions adapt to every fitness level.
+        </p>
+      </section>
+
+      <!-- 3. Coach Profile Card Section -->
+      <section id="coach" class="content-section">
+        <h2>Meet Your Coach</h2>
+        <div class="profile-card">
+          <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyMDAgMjAwJz48cmVjdCB3aWR0aD0nMjAwJyBoZWlnaHQ9JzIwMCcgZmlsbD0nI2ZlZDdhYScvPjxjaXJjbGUgY3g9JzEwMCcgY3k9Jzc1JyByPSczNicgZmlsbD0nIzFhMjAyYycvPjxwYXRoIGQ9J00zNSAxOTAgQzM1IDEzNSAxNjUgMTM1IDE2NSAxOTAnIGZpbGw9JyNmOTczMTYnLz48L3N2Zz4=" alt="Coach Amirul Hakim" class="coach-avatar">
+          <h3>Coach Amirul Hakim</h3>
+          <p class="coach-title">Certified Strength &amp; Conditioning Trainer</p>
+          <p class="coach-desc">
+            5+ years coaching university athletes in functional HIIT, endurance running, and injury-free mobility training.
+          </p>
+          <div class="social-links">
+            <a href="#coach">Instagram</a>
+            <a href="#coach">LinkedIn</a>
+            <a href="#coach">YouTube</a>
+          </div>
+          <a href="#join" class="contact-btn">Contact</a>
+        </div>
+      </section>
+
+      <!-- 4 & 5. Form on Image + JavaScript Progress Bar Section -->
+      <section id="join" class="join-bg-section">
+        <div class="form-card">
+          <h2>Join KampusFit Today</h2>
+
+          <!-- Progress Bar -->
+          <div class="progress-wrapper">
+            <div class="progress-track">
+              <div class="progress-fill" id="formProgressBar">0%</div>
+            </div>
+            <p id="progressStatus" class="ready-msg"></p>
+          </div>
+
+          <!-- Sign-Up Form -->
+          <form id="membershipForm">
+            <div class="form-group">
+              <label for="memberName">Full Name</label>
+              <input type="text" id="memberName" class="track-field" placeholder="e.g., Nurul Izzah" required>
+            </div>
+
+            <div class="form-group">
+              <label for="memberEmail">E-mail Address</label>
+              <input type="email" id="memberEmail" class="track-field" placeholder="student@ocean.umt.edu.my" required>
+            </div>
+
+            <div class="form-group">
+              <label for="memberPhone">Phone Number</label>
+              <input type="tel" id="memberPhone" class="track-field" placeholder="012-3456789" required>
+            </div>
+
+            <div class="form-group">
+              <label for="memberActivity">Preferred Activity</label>
+              <select id="memberActivity" class="track-field" required>
+                <option value="">-- Select an activity --</option>
+                <option value="HIIT">Cardio &amp; HIIT Bootcamp</option>
+                <option value="Strength">Strength &amp; Conditioning</option>
+                <option value="Running">Evening Coastal Running Club</option>
+                <option value="Yoga">Mobility &amp; Recovery Yoga</option>
+              </select>
+            </div>
+
+            <button type="submit" class="submit-btn">Complete Registration</button>
+          </form>
+          <p id="submitFeedback" class="feedback-msg"></p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2026 KampusFit Student Club &mdash; UMT Sports Complex</p>
+    </footer>
+  </div>
+
+  <!-- External JavaScript file -->
+  <script src="lab7_ExerB.js"></script>
+</body>
+</html>

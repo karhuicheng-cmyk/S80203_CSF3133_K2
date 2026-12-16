@@ -1,0 +1,275 @@
+/* Smooth scrolling and global reset */
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+}
+
+/* 2. Fixed Left Side Navigation */
+.sidenav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 170px;
+  height: 100%;
+  background-color: #0f172a;
+  padding-top: 28px;
+  z-index: 100;
+}
+
+.sidenav a {
+  display: block;
+  padding: 14px 20px;
+  color: #f8fafc;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.sidenav a:hover {
+  background-color: #f97316;
+  color: #ffffff;
+}
+
+/* Ensure side navigation does not cover main content */
+.main-wrapper {
+  margin-left: 170px;
+}
+
+/* 1. Transparent Image Text Banner */
+.hero-banner {
+  position: relative;
+  width: 100%;
+  height: 320px;
+}
+
+.hero-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(15, 23, 42, 0.72);
+  color: #ffffff;
+  padding: 22px 34px;
+  border-radius: 10px;
+  text-align: center;
+  width: 85%;
+  max-width: 650px;
+}
+
+.hero-overlay h1 {
+  margin: 0 0 8px 0;
+}
+
+.hero-overlay p {
+  margin: 0;
+}
+
+/* General Content Sections */
+.content-section {
+  max-width: 860px;
+  margin: 28px auto;
+  padding: 24px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+/* 3. Coach Profile Card */
+.profile-card {
+  max-width: 360px;
+  margin: 16px auto 0 auto;
+  padding: 24px;
+  text-align: center;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+.coach-avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #f97316;
+}
+
+.coach-title {
+  color: #f97316;
+  font-weight: bold;
+  margin: 4px 0 12px 0;
+}
+
+.coach-desc {
+  font-size: 0.95rem;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin: 16px 0;
+}
+
+.social-links a {
+  color: #0f172a;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.social-links a:hover {
+  color: #f97316;
+}
+
+.contact-btn {
+  display: inline-block;
+  padding: 10px 24px;
+  background-color: #0f172a;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.contact-btn:hover {
+  background-color: #f97316;
+}
+
+/* 4. Form Over Background Image */
+.join-bg-section {
+  background-image: linear-gradient(rgba(15, 23, 42, 0.65), rgba(15, 23, 42, 0.65)),
+    url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMjAwIDYwMCc+PHJlY3Qgd2lkdGg9JzEyMDAnIGhlaWdodD0nNjAwJyBmaWxsPScjMzM0MTU1Jy8+PGNpcmNsZSBjeD0nMjUwJyBjeT0nMzAwJyByPScyMDAnIGZpbGw9JyNmOTczMTYnIG9wYWNpdHk9JzAuMicvPjxjaXJjbGUgY3g9Jzk1MCcgY3k9JzMwMCcgaj0nMjAwJyByPScxODAnIGZpbGw9JyMzOGJkZjgnIG9wYWNpdHk9JzAuMTUnLz48L3N2Zz4=");
+  background-size: cover;
+  background-position: center;
+  padding: 48px 20px;
+}
+
+.form-card {
+  max-width: 520px;
+  margin: 0 auto;
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* 5. Progress Bar */
+.progress-wrapper {
+  margin-bottom: 18px;
+}
+
+.progress-track {
+  width: 100%;
+  height: 26px;
+  background-color: #e2e8f0;
+  border-radius: 13px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  width: 0%;
+  height: 100%;
+  background-color: #16a34a;
+  color: #ffffff;
+  font-weight: bold;
+  text-align: center;
+  line-height: 26px;
+  transition: width 0.25s ease;
+}
+
+.ready-msg {
+  margin: 6px 0 0 0;
+  font-weight: bold;
+  color: #16a34a;
+  min-height: 20px;
+}
+
+/* Form Inputs */
+.form-group {
+  margin-bottom: 14px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #f97316;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background-color: #ea580c;
+}
+
+.feedback-msg {
+  margin-top: 12px;
+  font-weight: bold;
+  color: #0f172a;
+}
+
+footer {
+  background-color: #0f172a;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 18px;
+}
+
+/* Responsive Media Query for Screens Narrower Than 768px (Requirement 4) */
+@media screen and (max-width: 768px) {
+  .sidenav {
+    position: static;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    padding: 8px 0;
+  }
+
+  .main-wrapper {
+    margin-left: 0;
+  }
+
+  .form-card {
+    width: 95%;
+    padding: 20px;
+  }
+}
