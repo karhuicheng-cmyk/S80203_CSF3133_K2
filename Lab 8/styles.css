@@ -1,0 +1,80 @@
+/* FutureTech Solutions Custom Branding */
+:root {
+  --ft-navy: #0f172a;
+  --ft-blue: #2563eb;
+  --ft-cyan: #06b6d4;
+  --ft-light: #f8fafc;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--ft-light);
+  color: #1e293b;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+/* Navbar & Brand Logo */
+.navbar {
+  background-color: var(--ft-navy) !important;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.brand-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  background: linear-gradient(135deg, var(--ft-blue), var(--ft-cyan));
+  color: #ffffff;
+  font-weight: 800;
+  border-radius: 8px;
+  margin-right: 10px;
+  font-size: 0.95rem;
+}
+
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(135deg, var(--ft-navy) 0%, #1e3a8a 100%);
+  color: #ffffff;
+  padding: 5rem 0;
+}
+
+.page-header {
+  background-color: var(--ft-navy);
+  color: #ffffff;
+  padding: 3rem 0;
+}
+
+/* Buttons & Cards */
+.btn-primary {
+  background-color: var(--ft-blue);
+  border-color: var(--ft-blue);
+}
+
+.btn-primary:hover {
+  background-color: #1d4ed8;
+  border-color: #1d4ed8;
+}
+
+.service-card {
+  border: none;
+  border-top: 4px solid var(--ft-blue);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(15, 23, 42, 0.08);
+}
+
+footer {
+  background-color: var(--ft-navy);
+  color: #cbd5e1;
+}

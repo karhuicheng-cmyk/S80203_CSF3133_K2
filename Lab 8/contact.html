@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FutureTech Solutions | Contact Us</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+        <span class="brand-badge">FT</span> FutureTech Solutions
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Page Header -->
+    <section class="page-header text-center">
+      <div class="container">
+        <h1 class="fw-bold">Contact Us</h1>
+        <p class="lead mb-0">Have a project in mind? Send us an inquiry and our consultants will respond within 24 hours.</p>
+      </div>
+    </section>
+
+    <!-- Contact Form & Office Details -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-5">
+          <!-- Inquiry Form -->
+          <div class="col-lg-7">
+            <div class="card border-0 shadow-sm p-4 bg-white">
+              <h3 class="fw-bold mb-4">Send an Inquiry</h3>
+
+              <div id="formAlert" class="alert alert-success d-none" role="alert">
+                Thank you! Your inquiry has been received. A FutureTech consultant will contact you shortly.
+              </div>
+
+              <form id="inquiryForm">
+                <div class="mb-3">
+                  <label for="fullName" class="form-label fw-semibold">Full Name *</label>
+                  <input type="text" class="form-control" id="fullName" placeholder="e.g., Aina Sofea" required>
+                </div>
+
+                <div class="row g-3 mb-3">
+                  <div class="col-md-6">
+                    <label for="emailAddress" class="form-label fw-semibold">Email Address *</label>
+                    <input type="email" class="form-control" id="emailAddress" placeholder="name@company.com" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="phoneNumber" class="form-label fw-semibold">Phone Number</label>
+                    <input type="tel" class="form-control" id="phoneNumber" placeholder="+60 12-345 6789">
+                  </div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="serviceSelect" class="form-label fw-semibold">Service of Interest *</label>
+                  <select class="form-select" id="serviceSelect" required>
+                    <option value="" selected disabled>Select a consulting service...</option>
+                    <option value="Cloud Migration">Cloud Migration &amp; Management</option>
+                    <option value="Cybersecurity">Cybersecurity Audits</option>
+                    <option value="Infrastructure">IT Infrastructure Setup</option>
+                    <option value="Software Strategy">Custom Software Strategy</option>
+                    <option value="Backup & Recovery">Data Backup &amp; Disaster Recovery</option>
+                    <option value="Managed Helpdesk">Managed IT Helpdesk</option>
+                  </select>
+                </div>
+
+                <div class="mb-4">
+                  <label for="messageBox" class="form-label fw-semibold">Project Details / Inquiry *</label>
+                  <textarea class="form-control" id="messageBox" rows="4" placeholder="Tell us about your current IT setup or business goals..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-lg w-100">Submit Inquiry</button>
+              </form>
+            </div>
+          </div>
+
+          <!-- Contact Information -->
+          <div class="col-lg-5">
+            <div class="card border-0 shadow-sm p-4 bg-white mb-4">
+              <h4 class="fw-bold mb-3">Get in Touch</h4>
+              <p class="text-muted">Prefer direct communication? Reach out to our consulting desk during business hours.</p>
+              <ul class="list-unstyled mb-0">
+                <li class="mb-3"><strong>Email:</strong><br>hello@futuretechsolutions.io</li>
+                <li class="mb-3"><strong>Phone:</strong><br>+60 3-5550 1928</li>
+                <li class="mb-3"><strong>Office Address:</strong><br>Level 12, Menara Tech Hub, Cyberjaya, Selangor</li>
+                <li><strong>Business Hours:</strong><br>Monday – Friday: 9:00 AM – 6:00 PM</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="py-4 mt-auto">
+    <div class="container text-center">
+      <p class="mb-1 fw-semibold text-white">FutureTech Solutions</p>
+      <p class="small mb-0">&copy; 2026 FutureTech Solutions. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>">
+  <script>
+    document.getElementById('inquiryForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+      document.getElementById('formAlert').classList.remove('d-none');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
